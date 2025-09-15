@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Аренда квартир — Поляна, Закарпатская область</title>
+  <style>
+    :root{--accent:#2d6a4f;--muted:#666}
+    body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;color:#222}
+    header{background:url('images/nature-hero.jpg') center/cover no-repeat;min-height:260px;display:flex;align-items:center}
+    .overlay{background:linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.15));width:100%;padding:28px}
+    .container{max-width:980px;margin:0 auto;padding:18px}
+    h1{color:#fff;margin:0;font-size:28px}
+    p.lead{color:#f0f0f0;margin:6px 0 0}
+    .card-wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+    .card{background:#fff;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.08);overflow:hidden}
+    .card img{width:100%;height:190px;object-fit:cover;display:block}
+    .card-body{padding:12px}
+    .price{font-weight:700;color:var(--accent);font-size:20px}
+    .contact{display:flex;gap:8px;align-items:center}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;background:var(--accent);color:#fff}
+    footer{border-top:1px solid #eee;padding:18px;text-align:center;color:var(--muted);font-size:14px}
+    .gallery{display:flex;gap:8px;flex-wrap:wrap}
+    .gallery img{width:calc(50% - 8px);height:120px;object-fit:cover;border-radius:8px}
+    @media(max-width:700px){.card-wrap{grid-template-columns:1fr}.gallery img{width:100%}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="overlay">
+      <div class="container">
+        <h1>Сдаём квартиры в с. Поляна (Закарпатская обл.)</h1>
+        <p class="lead">Красота Карпат — рядом. Природа, тишина и удобства для отдыха.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section style="margin-top:18px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>Контакты:</strong>
+          <div class="contact" style="margin-top:6px">
+            <div>Яна — <a href="tel:+380982806659">+38 098 280 66 59</a></div>
+            <div style="margin-left:10px">Viber / Telegram: <span style="font-weight:700">Яна</span></div>
+          </div>
+        </div>
+        <div>
+          <a class="btn" href="tel:+380982806659">Позвонить / Забронировать</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card-wrap" aria-label="Предложения">
+      <article class="card">
+        <img src="images/one-room.jpg" alt="Одна комната — Поляна">
+        <div class="card-body">
+          <h3>Одна комната</h3>
+          <p>Уютная комната с необходимой мебелью, двуспальная кровать, Wi‑Fi, кухня в общем пользовании.</p>
+          <div class="price">1000 грн / сутки</div>
+          <p style="margin-top:8px;font-size:14px;color:var(--muted)">До 2 гостей. Бесплатная парковка.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/two-rooms.jpg" alt="Две комнаты — Поляна">
+        <div class="card-body">
+          <h3>2 комнаты (квартира)</h3>
+          <p>Две отдельные комнаты, большая кухня, санузел, терраса с видом на лес.</p>
+          <div class="price">1500 грн / сутки</div>
+          <p style="margin-top:8px;font-size:14px;color:var(--muted)">До 4 гостей. Возможно размещение с детьми.</p>
+        </div>
+      </article>
+    </section>
+
+    <section style="margin-top:18px">
+      <h2>Галерея — природа Поляны</h2>
+      <p style="color:var(--muted)">Замените эти фото на реальные — скачайте их из предложенных источников.</p>
+      <div class="gallery" style="margin-top:8px">
+        <img src="images/nature1.jpg" alt="Горы и долина">
+        <img src="images/nature2.jpg" alt="Озеро и лес">
+        <img src="images/nature3.jpg" alt="Деревянные домики в горах">
+        <img src="images/nature4.jpg" alt="Тропинка в лесу">
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <h2>Условия бронирования</h2>
+      <ul>
+        <li>Заезд после 14:00, выезд до 12:00.</li>
+        <li>Залог подтверждается при брони (обсуждается отдельно).</li>
+        <li>Во время праздников возможен повышенный тариф.</li>
+      </ul>
+    </section>
+
+    <section style="margin-top:18px">
+      <h2>Как добраться</h2>
+      <p style="color:var(--muted)">Ближайший крупный город — Мукачево (примерно 10–15 км). Поездом до Мукачево, далее местным автобусом или на такси до Поляны.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>Контакты для бронирования: <a href="tel:+380982806659">+38 098 280 66 59</a> — Яна (Viber, Telegram)</div>
+      <div style="margin-top:6px">© Аренда квартир в Поляне — удобный отдых в Карпатах</div>
+    </div>
+  </footer>
+</body>
+</html>
